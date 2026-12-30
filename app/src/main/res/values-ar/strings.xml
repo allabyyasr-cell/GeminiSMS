@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">رسائلي</string>
+    <string name="search_hint">ابحث في الرسائل أو الأرقام أو الرموز...</string>
+    <string name="default_banner_text">عيّن «رسائلي» كتطبيق افتراضي لاستقبال وحذف الرسائل</string>
+    <string name="btn_set_default">تعيين</string>
+    <string name="empty_messages">لا توجد رسائل بعد</string>
+    <string name="new_chat">محادثة جديدة</string>
+    <string name="phone_number_hint">رقم الهاتف</string>
+    <string name="btn_open">فتح</string>
+    <string name="btn_cancel">إلغاء</string>
+    <string name="type_message_hint">اكتب رسالة...</string>
+    <string name="copy_otp_format">نسخ الرمز: %1$s</string>
+    <string name="copied_toast">تم النسخ</string>
+    <string name="delete_thread_title">حذف المحادثة</string>
+    <string name="delete_thread_msg">هل تريد حذف جميع رسائل هذه المحادثة؟</string>
+    <string name="btn_delete">حذف</string>
+    <string name="default_required_delete">عيّن التطبيق كافتراضي للرسائل أولاً للحذف</string>
+    <string name="send_failed">تعذر إرسال الرسالة، تحقق من الصلاحيات والشريحة</string>
+    <string name="hyperos_hint">فعّل التشغيل التلقائي والبطارية (بلا قيود) على HyperOS</string>
+</resources>

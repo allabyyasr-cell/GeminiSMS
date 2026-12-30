@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">GeminiSMS</string>
+    <string name="search_hint">Search messages, numbers, symbols...</string>
+    <string name="default_banner_text">Set GeminiSMS as default to receive and delete messages</string>
+    <string name="btn_set_default">Set</string>
+    <string name="empty_messages">No messages yet</string>
+    <string name="new_chat">New conversation</string>
+    <string name="phone_number_hint">Phone number</string>
+    <string name="btn_open">Open</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="type_message_hint">Type a message...</string>
+    <string name="copy_otp_format">Copy code: %1$s</string>
+    <string name="copied_toast">Copied</string>
+    <string name="delete_thread_title">Delete conversation</string>
+    <string name="delete_thread_msg">Delete all messages in this conversation?</string>
+    <string name="btn_delete">Delete</string>
+    <string name="default_required_delete">Set app as default SMS first to delete</string>
+    <string name="send_failed">Failed to send, check permissions and SIM</string>
+    <string name="hyperos_hint">Enable Autostart and Battery (No restrictions) on HyperOS</string>
+</resources>
